@@ -1,17 +1,18 @@
 {
-	"geode": "{{ geode }}",
+	"geode": "v6.1.0",
 	"gd": {
 		"win": "2.2091",
 		"android": "2.2091",
 		"mac": "2.2091",
 		"ios": "2.2091"
 	},
-	"id": "{{ id }}",
-	"name": "{{ name }}",
-	"version": "{{ version }}",
-	"developer": "{{ developer }}",
-	"description": "{{ description }}",
+	"id": "gdplayer123672.fake-robtop",
+	"name": "Become RobTop",
+	"version": "1.0.0",
+	"developer": "gdplayer123672",
+	"description": "Want To Be RobTop And Rate Levels Like Him? Well Lucky You! You Found The Right Mod! ",
 	"dependencies": {
+		
 		"geode.node-ids": ">=v1.23.3"
 	}
 }
